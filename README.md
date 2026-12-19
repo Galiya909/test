@@ -9,7 +9,9 @@
 
 ## Как запустить с работающим ИИ (Vercel, бесплатно)
 1. Зайдите на vercel.com через GitHub и импортируйте этот репозиторий (Add New → Project).
-2. В Settings → Environment Variables добавьте `ANTHROPIC_API_KEY` (ключ из console.anthropic.com).
+2. В Settings → Environment Variables добавьте один из ключей:
+   - `OPENROUTER_API_KEY` — ключ OpenRouter (модель можно сменить переменной `OPENROUTER_MODEL`, по умолчанию `anthropic/claude-opus-5.5`);
+   - или `ANTHROPIC_API_KEY` — ключ из console.anthropic.com.
 3. Нажмите Deploy. Сайт и ассистент заработают по адресу вида `https://test-xxx.vercel.app`.
 
 Ключ хранится только на сервере и не виден посетителям сайта.
