@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Психолог — консультации онлайн и очно</title>
+  <meta name="description" content="Индивидуальные и парные консультации психолога. Тревога, отношения, самооценка, кризисы. Запись онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo">Имя&nbsp;Фамилия<span>психолог</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Как проходит</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contact" class="btn btn--small">Записаться</a>
+    </nav>
+    <button class="burger" aria-label="Открыть меню" onclick="document.getElementById('nav').classList.toggle('nav--open')">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Психологическое консультирование</p>
+        <h1>Место, где можно выдохнуть и&nbsp;разобраться в&nbsp;себе</h1>
+        <p class="lead">Помогаю справиться с тревогой, выгоранием, сложностями в отношениях и вернуть ощущение опоры. Бережно, конфиденциально, без оценок.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn">Записаться на консультацию</a>
+          <button class="btn btn--ghost" data-open-chat>Задать вопрос ассистенту</button>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>8+</strong> лет практики</li>
+          <li><strong>Онлайн</strong> и очно</li>
+          <li><strong>50 мин</strong> сессия</li>
+        </ul>
+      </div>
+      <div class="hero__photo" aria-hidden="true">
+        <div class="photo-placeholder">Ваше фото</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>Обо мне</h2>
+        <p>Я практикующий психолог. Работаю в интегративном подходе: когнитивно-поведенческая терапия, эмоционально-фокусированный подход, элементы гештальта. Подбираю методы под ваш запрос, а не наоборот.</p>
+        <p>Регулярно прохожу супервизию и личную терапию — это стандарт профессиональной этики и гарантия качества работы.</p>
+      </div>
+      <ul class="cred">
+        <li><span>Образование</span>Высшее психологическое образование</li>
+        <li><span>Подготовка</span>Повышение квалификации по КПТ и работе с тревожными расстройствами</li>
+        <li><span>Этика</span>Работаю по этическому кодексу психолога, соблюдаю полную конфиденциальность</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="section section--tint">
+    <div class="container">
+      <h2>Услуги</h2>
+      <p class="section__lead">С чем можно прийти: тревога и панические атаки, выгорание, низкая самооценка, кризисы и потери, конфликты в паре и семье, поиск себя.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Индивидуальная консультация</h3>
+          <p>Работа с личным запросом: эмоции, отношения, самооценка, жизненные решения.</p>
+          <p class="card__meta">50 минут · онлайн или очно</p>
+          <p class="card__price">Стоимость: укажите</p>
+        </article>
+        <article class="card card--accent">
+          <h3>Первая встреча</h3>
+          <p>Знакомимся, проясняем запрос и решаем, подходим ли мы друг другу для дальнейшей работы.</p>
+          <p class="card__meta">50 минут · онлайн или очно</p>
+          <p class="card__price">Стоимость: укажите</p>
+        </article>
+        <article class="card">
+          <h3>Парная консультация</h3>
+          <p>Для пар, которые хотят лучше понимать друг друга, выйти из конфликтов и восстановить близость.</p>
+          <p class="card__meta">80 минут · онлайн или очно</p>
+          <p class="card__price">Стоимость: укажите</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="section">
+    <div class="container">
+      <h2>Как проходит работа</h2>
+      <ol class="steps">
+        <li><h3>Заявка</h3><p>Оставляете заявку на сайте или пишете в мессенджер. Подбираем удобное время.</p></li>
+        <li><h3>Первая встреча</h3><p>Обсуждаем ваш запрос, ожидания и формат работы.</p></li>
+        <li><h3>Регулярные сессии</h3><p>Обычно раз в неделю. Количество встреч зависит от запроса.</p></li>
+        <li><h3>Результат</h3><p>Больше понимания себя, устойчивости и новых способов справляться.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="section section--tint">
+    <div class="container narrow">
+      <h2>Частые вопросы</h2>
+      <details><summary>Это конфиденциально?</summary><p>Да. Всё, что вы рассказываете, остаётся между нами. Исключения — только ситуации прямой угрозы жизни, предусмотренные законом.</p></details>
+      <details><summary>Чем онлайн отличается от очной встречи?</summary><p>По эффективности — практически ничем. Онлайн удобен, если вы в другом городе или у вас плотный график. Нужны только наушники и спокойное место.</p></details>
+      <details><summary>Сколько нужно встреч?</summary><p>Конкретный вопрос можно проработать за 5–10 встреч. Глубокие изменения обычно требуют больше времени. Мы регулярно сверяемся, как идёт работа.</p></details>
+      <details><summary>Можно ли перенести или отменить сессию?</summary><p>Да, если предупредить не позднее чем за 24 часа.</p></details>
+      <details><summary>Вы работаете с психиатрическими диагнозами?</summary><p>Психолог не ставит диагнозы и не назначает лекарства. При необходимости порекомендую обратиться к психиатру или психотерапевту, и мы можем работать параллельно.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>Записаться</h2>
+        <p>Оставьте заявку, и я свяжусь с вами в течение дня, чтобы подобрать время.</p>
+        <ul class="contacts">
+          <li>Телефон / WhatsApp / Telegram: <a href="#">укажите номер</a></li>
+          <li>Email: <a href="#">укажите email</a></li>
+          <li>Адрес кабинета: укажите адрес</li>
+        </ul>
+        <p class="note">Если вам сейчас очень плохо и есть мысли причинить себе вред — пожалуйста, позвоните в экстренную службу <strong>112</strong> или на местную линию психологической помощи.</p>
+      </div>
+      <form class="form" id="lead-form">
+        <label>Имя<input name="name" required></label>
+        <label>Телефон или мессенджер<input name="contact" required></label>
+        <label>Формат
+          <select name="format"><option>Онлайн</option><option>Очно</option><option>Пока не знаю</option></select>
+        </label>
+        <label>Коротко о запросе (необязательно)<textarea name="message" rows="3"></textarea></label>
+        <label class="check"><input type="checkbox" required> Согласен(на) на обработку персональных данных</label>
+        <button class="btn" type="submit">Отправить заявку</button>
+        <p class="form__ok" hidden>Спасибо! Заявка принята, я свяжусь с вами.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">© <span id="year"></span> Имя Фамилия, психолог. Консультации не являются медицинской услугой.</div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Заглушка формы: подключите сервис приёма заявок (Formspree, Telegram-бот и т.п.)
+  document.getElementById('lead-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.querySelector('.form__ok').hidden = false;
+    this.reset();
+  });
+</script>
+<script src="chat-widget.js" data-endpoint="/api/chat" defer></script>
+</body>
+</html>
