@@ -4,146 +4,153 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Психолог — консультации онлайн и очно</title>
-  <meta name="claude:search" content="Одностраничный сайт частного психолога: обо мне, услуги, этапы работы, частые вопросы и форма записи на консультацию. Спокойные тёплые тона, шалфейно-зелёный акцент. В углу открывается чат-виджет ИИ-ассистента, который отвечает на вопросы об услугах.">
+  <meta name="claude:search" content="Одностраничный сайт частного психолога в элегантном стиле: изумрудно-зелёный и кремовый, тонкий шрифт с засечками, рукописные акценты и рамки с двойной линией. Фото психолога на главном экране, услуги, этапы работы, частые вопросы и форма записи. В углу открывается чат-виджет ИИ-ассистента.">
   <meta name="description" content="Индивидуальные и парные консультации психолога. Тревога, отношения, самооценка, кризисы. Запись онлайн.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Marck+Script&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="header">
-  <div class="container header__inner">
-    <a href="#top" class="logo">Имя&nbsp;Фамилия<span>психолог</span></a>
-    <nav class="nav" id="nav">
+<header class="hero" id="top">
+  <nav class="nav">
+    <div class="nav__side">
       <a href="#about">Обо мне</a>
-      <a href="#services">Услуги</a>
+      <a href="#services">Форматы</a>
       <a href="#process">Как проходит</a>
+    </div>
+    <a href="#top" class="mono" aria-label="На главную">
+      <span class="mono__ring">П</span>
+      <span class="mono__name">Имя Фамилия</span>
+      <span class="mono__sub">психолог</span>
+    </a>
+    <div class="nav__side nav__side--right">
       <a href="#faq">Вопросы</a>
-      <a href="#contact" class="btn btn--small">Записаться</a>
-    </nav>
-    <button class="burger" aria-label="Открыть меню" onclick="document.getElementById('nav').classList.toggle('nav--open')">☰</button>
+      <button class="linkbtn" data-open-chat>Ассистент</button>
+      <a href="#contact">Записаться</a>
+    </div>
+  </nav>
+
+  <div class="hero__content">
+    <p class="script">Бережно &amp; честно</p>
+    <h1>Место, где можно выдохнуть и&nbsp;разобраться в&nbsp;себе</h1>
+    <p class="hero__lead">Индивидуальные и парные консультации, которые помогают справиться с тревогой, выгоранием и сложностями в отношениях и вернуть ощущение опоры.</p>
+    <div class="hero__actions">
+      <a href="#contact" class="btn">Записаться</a>
+      <button class="btn btn--line" data-open-chat>Задать вопрос</button>
+    </div>
+    <ul class="hero__list">
+      <li>Тревога и панические атаки</li>
+      <li>Выгорание и усталость</li>
+      <li>Самооценка и поиск себя</li>
+      <li>Отношения в паре и семье</li>
+    </ul>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="container hero__inner">
-      <div class="hero__text">
-        <p class="eyebrow">Психологическое консультирование</p>
-        <h1>Место, где можно выдохнуть и&nbsp;разобраться в&nbsp;себе</h1>
-        <p class="lead">Помогаю справиться с тревогой, выгоранием, сложностями в отношениях и вернуть ощущение опоры. Бережно, конфиденциально, без оценок.</p>
-        <div class="hero__actions">
-          <a href="#contact" class="btn">Записаться на консультацию</a>
-          <button class="btn btn--ghost" data-open-chat>Задать вопрос ассистенту</button>
+<main class="paper">
+  <section id="services" class="section">
+    <div class="frame">
+      <h2 class="title"><span>✦</span> Формат для каждого <span>✦</span></h2>
+      <div class="vs">
+        <div>
+          <p class="script script--green">Индивидуальный</p>
+          <p class="muted">Для тех, кому важен личный подход и глубокая работа</p>
         </div>
-        <ul class="hero__facts">
-          <li><strong>8+</strong> лет практики</li>
-          <li><strong>Онлайн</strong> и очно</li>
-          <li><strong>50 мин</strong> сессия</li>
-        </ul>
+        <span class="vs__mid">vs</span>
+        <div>
+          <p class="script script--green">Парный формат</p>
+          <p class="muted">Для пар, которые хотят слышать и понимать друг друга</p>
+        </div>
       </div>
-      <div class="hero__photo" aria-hidden="true">
-        <div class="photo-placeholder">Ваше фото</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <div class="container two-col">
-      <div>
-        <h2>Обо мне</h2>
-        <p>Я практикующий психолог. Работаю в интегративном подходе: когнитивно-поведенческая терапия, эмоционально-фокусированный подход, элементы гештальта. Подбираю методы под ваш запрос, а не наоборот.</p>
-        <p>Регулярно прохожу супервизию и личную терапию — это стандарт профессиональной этики и гарантия качества работы.</p>
-      </div>
-      <ul class="cred">
-        <li><span>Образование</span>Высшее психологическое образование</li>
-        <li><span>Подготовка</span>Повышение квалификации по КПТ и работе с тревожными расстройствами</li>
-        <li><span>Этика</span>Работаю по этическому кодексу психолога, соблюдаю полную конфиденциальность</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="services" class="section section--tint">
-    <div class="container">
-      <h2>Услуги</h2>
-      <p class="section__lead">С чем можно прийти: тревога и панические атаки, выгорание, низкая самооценка, кризисы и потери, конфликты в паре и семье, поиск себя.</p>
       <div class="cards">
         <article class="card">
-          <h3>Индивидуальная консультация</h3>
-          <p>Работа с личным запросом: эмоции, отношения, самооценка, жизненные решения.</p>
+          <h3>Первая встреча</h3>
+          <p>Знакомимся, проясняем запрос и решаем, подходим ли мы друг другу.</p>
           <p class="card__meta">50 минут · онлайн или очно</p>
           <p class="card__price">Стоимость: укажите</p>
         </article>
-        <article class="card card--accent">
-          <h3>Первая встреча</h3>
-          <p>Знакомимся, проясняем запрос и решаем, подходим ли мы друг другу для дальнейшей работы.</p>
+        <article class="card">
+          <h3>Индивидуальная консультация</h3>
+          <p>Эмоции, отношения, самооценка, жизненные решения и кризисы.</p>
           <p class="card__meta">50 минут · онлайн или очно</p>
           <p class="card__price">Стоимость: укажите</p>
         </article>
         <article class="card">
           <h3>Парная консультация</h3>
-          <p>Для пар, которые хотят лучше понимать друг друга, выйти из конфликтов и восстановить близость.</p>
+          <p>Выход из конфликтов, восстановление доверия и близости.</p>
           <p class="card__meta">80 минут · онлайн или очно</p>
           <p class="card__price">Стоимость: укажите</p>
         </article>
       </div>
     </div>
+    <p class="center muted note-small">Оба формата помогают по-своему. Если сомневаетесь, с чего начать, — начните с первой встречи.</p>
   </section>
 
-  <section id="process" class="section">
-    <div class="container">
-      <h2>Как проходит работа</h2>
-      <ol class="steps">
-        <li><h3>Заявка</h3><p>Оставляете заявку на сайте или пишете в мессенджер. Подбираем удобное время.</p></li>
-        <li><h3>Первая встреча</h3><p>Обсуждаем ваш запрос, ожидания и формат работы.</p></li>
-        <li><h3>Регулярные сессии</h3><p>Обычно раз в неделю. Количество встреч зависит от запроса.</p></li>
-        <li><h3>Результат</h3><p>Больше понимания себя, устойчивости и новых способов справляться.</p></li>
-      </ol>
+  <section id="about" class="section about">
+    <figure class="arch"><img src="images/theatre.jpg" alt="Психолог в театре" loading="lazy"></figure>
+    <div class="about__text">
+      <p class="script script--green">Обо мне</p>
+      <h2>Психолог, который слышит</h2>
+      <p>Работаю в интегративном подходе: когнитивно-поведенческая терапия, эмоционально-фокусированный подход, элементы гештальта. Подбираю методы под ваш запрос, а не наоборот.</p>
+      <p>Регулярно прохожу супервизию и личную терапию — это стандарт профессиональной этики и гарантия качества работы.</p>
+      <ul class="stars">
+        <li>Высшее психологическое образование</li>
+        <li>Повышение квалификации по КПТ и работе с тревогой</li>
+        <li>Полная конфиденциальность</li>
+      </ul>
     </div>
   </section>
 
-  <section id="faq" class="section section--tint">
-    <div class="container narrow">
-      <h2>Частые вопросы</h2>
-      <details><summary>Это конфиденциально?</summary><p>Да. Всё, что вы рассказываете, остаётся между нами. Исключения — только ситуации прямой угрозы жизни, предусмотренные законом.</p></details>
-      <details><summary>Чем онлайн отличается от очной встречи?</summary><p>По эффективности — практически ничем. Онлайн удобен, если вы в другом городе или у вас плотный график. Нужны только наушники и спокойное место.</p></details>
-      <details><summary>Сколько нужно встреч?</summary><p>Конкретный вопрос можно проработать за 5–10 встреч. Глубокие изменения обычно требуют больше времени. Мы регулярно сверяемся, как идёт работа.</p></details>
-      <details><summary>Можно ли перенести или отменить сессию?</summary><p>Да, если предупредить не позднее чем за 24 часа.</p></details>
-      <details><summary>Вы работаете с психиатрическими диагнозами?</summary><p>Психолог не ставит диагнозы и не назначает лекарства. При необходимости порекомендую обратиться к психиатру или психотерапевту, и мы можем работать параллельно.</p></details>
-    </div>
+  <section id="process" class="section band">
+    <h2 class="title title--light"><span>✦</span> Как проходит работа <span>✦</span></h2>
+    <ol class="steps">
+      <li><h3>Заявка</h3><p>Оставляете заявку на сайте или пишете в мессенджер.</p></li>
+      <li><h3>Знакомство</h3><p>Обсуждаем запрос, ожидания и формат работы.</p></li>
+      <li><h3>Сессии</h3><p>Обычно раз в неделю, онлайн или в кабинете.</p></li>
+      <li><h3>Опора</h3><p>Больше понимания себя и новых способов справляться.</p></li>
+    </ol>
   </section>
 
-  <section id="contact" class="section">
-    <div class="container two-col">
-      <div>
-        <h2>Записаться</h2>
-        <p>Оставьте заявку, и я свяжусь с вами в течение дня, чтобы подобрать время.</p>
-        <ul class="contacts">
-          <li>Телефон / WhatsApp / Telegram: <a href="#">укажите номер</a></li>
-          <li>Email: <a href="#">укажите email</a></li>
-          <li>Адрес кабинета: укажите адрес</li>
-        </ul>
-        <p class="note">Если вам сейчас очень плохо и есть мысли причинить себе вред — пожалуйста, позвоните в экстренную службу <strong>112</strong> или на местную линию психологической помощи.</p>
-      </div>
+  <section id="faq" class="section narrow">
+    <h2 class="title"><span>✦</span> Частые вопросы <span>✦</span></h2>
+    <details><summary>Это конфиденциально?</summary><p>Да. Всё, что вы рассказываете, остаётся между нами. Исключения — только ситуации прямой угрозы жизни, предусмотренные законом.</p></details>
+    <details><summary>Чем онлайн отличается от очной встречи?</summary><p>По эффективности — практически ничем. Нужны наушники и спокойное место, где вас никто не услышит.</p></details>
+    <details><summary>Сколько нужно встреч?</summary><p>Конкретный вопрос можно проработать за 5–10 встреч. Глубокие изменения требуют больше времени.</p></details>
+    <details><summary>Можно ли перенести сессию?</summary><p>Да, если предупредить не позднее чем за 24 часа.</p></details>
+    <details><summary>Вы работаете с диагнозами?</summary><p>Психолог не ставит диагнозы и не назначает лекарства. При необходимости порекомендую психиатра, и мы можем работать параллельно.</p></details>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="frame frame--form">
+      <p class="script script--green">Запись</p>
+      <h2>Оставьте заявку</h2>
+      <p class="muted">Свяжусь с вами в течение дня, чтобы подобрать удобное время.</p>
       <form class="form" id="lead-form">
-        <label>Имя<input name="name" required></label>
-        <label>Телефон или мессенджер<input name="contact" required></label>
+        <label>Имя<input id="f-name" name="name" required></label>
+        <label>Телефон или мессенджер<input id="f-contact" name="contact" required></label>
         <label>Формат
-          <select name="format"><option>Онлайн</option><option>Очно</option><option>Пока не знаю</option></select>
+          <select id="f-format" name="format"><option>Онлайн</option><option>Очно</option><option>Пока не знаю</option></select>
         </label>
-        <label>Коротко о запросе (необязательно)<textarea name="message" rows="3"></textarea></label>
-        <label class="check"><input type="checkbox" required> Согласен(на) на обработку персональных данных</label>
+        <label>Коротко о запросе (необязательно)<textarea id="f-msg" name="message" rows="3"></textarea></label>
+        <label class="check"><input id="f-ok" type="checkbox" required> Согласен(на) на обработку персональных данных</label>
         <button class="btn" type="submit">Отправить заявку</button>
         <p class="form__ok" hidden>Спасибо! Заявка принята, я свяжусь с вами.</p>
       </form>
+      <ul class="contacts">
+        <li>Телефон / WhatsApp / Telegram: укажите номер</li>
+        <li>Email: укажите email</li>
+        <li>Кабинет: укажите адрес</li>
+      </ul>
+      <p class="note">Если вам сейчас очень плохо и есть мысли причинить себе вред — позвоните в экстренную службу <strong>112</strong> или на местную линию психологической помощи.</p>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="container">© <span id="year"></span> Имя Фамилия, психолог. Консультации не являются медицинской услугой.</div>
+  <span class="mono__ring mono__ring--small">П</span>
+  <p>© <span id="year"></span> Имя Фамилия, психолог. Консультации не являются медицинской услугой.</p>
 </footer>
 
 <script>
