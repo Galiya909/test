@@ -41,6 +41,8 @@ a { color: var(--accent-dark); }
 .hero__actions { display: flex; gap: 14px; flex-wrap: wrap; margin: 28px 0; }
 .hero__facts { display: flex; gap: 34px; list-style: none; padding: 0; margin: 0; color: var(--muted); }
 .hero__facts strong { display: block; font-family: Lora, serif; font-size: 1.5rem; color: var(--text); }
+.hero__img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: center 15%; border-radius: 200px 200px var(--radius) var(--radius); box-shadow: var(--shadow); }
+.about__img { display: block; width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; object-position: 65% center; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 28px; }
 .photo-placeholder { aspect-ratio: 4/5; border-radius: 200px 200px var(--radius) var(--radius); background: linear-gradient(160deg, #dfe7e1, #efe5d6); display: grid; place-items: center; color: var(--muted); box-shadow: var(--shadow); }
 
 .section { padding: 80px 0; }
