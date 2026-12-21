@@ -5,7 +5,7 @@
 (function () {
   const script = document.currentScript;
   const ENDPOINT = (script && script.dataset.endpoint) || '/api/chat';
-  const GREETING = 'Здравствуйте! Я ИИ-ассистент кабинета психолога. Могу рассказать об услугах, формате работы и помочь записаться. Чем помочь?';
+  const GREETING = 'Здравствуйте! Я ИИ-ассистент Галии Аубакировой. Могу рассказать об услугах, формате работы и помочь записаться. Чем помочь?';
   const CRISIS = /суицид|покончить|убить себя|не хочу жить|самоповрежд|порезать себя|умереть/i;
   const CRISIS_TEXT = 'Мне очень жаль, что вам сейчас так тяжело. Пожалуйста, не оставайтесь с этим одни: позвоните прямо сейчас в экстренную службу 112 или на линию психологической помощи вашего региона. Если рядом есть близкий человек, расскажите ему, как вы себя чувствуете. Я ассистент и не могу заменить срочную помощь.';
 
@@ -41,7 +41,7 @@
       <button class="cw-close" aria-label="Закрыть">×</button></div>
     <div class="cw-body"></div>
     <div class="cw-quick">
-      <button>Какие услуги есть?</button><button>Как записаться?</button><button>Сколько стоит?</button><button>Как проходит онлайн?</button>
+      <button>С чем вы работаете?</button><button>Как записаться?</button><button>Сколько стоит?</button><button>Как проходит онлайн?</button>
     </div>
     <form class="cw-form"><textarea rows="1" placeholder="Напишите сообщение…" maxlength="1000"></textarea><button type="submit" aria-label="Отправить">➤</button></form>
     <div class="cw-foot">Ассистент — ИИ, он не заменяет психолога. В экстренной ситуации звоните 112.</div>`;
