@@ -44,7 +44,7 @@
       <button>С чем вы работаете?</button><button>Как записаться?</button><button>Сколько стоит?</button><button>Как проходит онлайн?</button>
     </div>
     <form class="cw-form"><textarea rows="1" placeholder="Напишите сообщение…" maxlength="1000"></textarea><button type="submit" aria-label="Отправить">➤</button></form>
-    <div class="cw-foot">Ассистент — ИИ, он не заменяет психолога. В экстренной ситуации звоните 112.</div>`;
+    <div class="cw-foot">Ассистент — ИИ, он не заменяет психолога. Не пишите здесь фамилию, контакты и подробности о здоровье. В экстренной ситуации звоните 112. <a href="privacy.html" target="_blank" style="color:inherit">Политика данных</a></div>`;
   document.body.append(btn, panel);
 
   const body = panel.querySelector('.cw-body');
