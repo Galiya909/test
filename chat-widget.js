@@ -10,23 +10,23 @@
   const CRISIS_TEXT = 'Мне очень жаль, что вам сейчас так тяжело. Пожалуйста, не оставайтесь с этим одни: позвоните прямо сейчас в экстренную службу 112 или на линию психологической помощи вашего региона. Если рядом есть близкий человек, расскажите ему, как вы себя чувствуете. Я ассистент и не могу заменить срочную помощь.';
 
   const css = `
-  .cw-btn{position:fixed;right:22px;bottom:22px;z-index:1000;width:62px;height:62px;border-radius:50%;border:0;background:#2e6a58;color:#fff;font-size:28px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:transform .2s}
+  .cw-btn{position:fixed;right:22px;bottom:22px;z-index:1000;width:62px;height:62px;border-radius:50%;border:0;background:#9c7a58;color:#fff;font-size:28px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:transform .2s}
   .cw-btn:hover{transform:scale(1.06)}
   .cw-panel{position:fixed;right:22px;bottom:96px;z-index:1000;width:min(380px,calc(100vw - 32px));height:min(560px,calc(100vh - 130px));background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.2);display:none;flex-direction:column;overflow:hidden;font-family:Inter,system-ui,sans-serif}
   .cw-panel.open{display:flex}
-  .cw-head{background:#2e6a58;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+  .cw-head{background:#9c7a58;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
   .cw-head b{display:block;font-size:1rem}.cw-head small{opacity:.85;font-size:.78rem}
   .cw-close{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
-  .cw-body{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:#fbfaf6}
+  .cw-body{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:#f6eee2}
   .cw-msg{max-width:85%;padding:10px 14px;border-radius:14px;font-size:.93rem;line-height:1.45;white-space:pre-wrap;word-wrap:break-word}
   .cw-bot{background:#fff;align-self:flex-start;border-bottom-left-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
-  .cw-user{background:#2e6a58;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+  .cw-user{background:#9c7a58;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
   .cw-typing{opacity:.6;font-style:italic}
-  .cw-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px;background:#fbfaf6}
-  .cw-quick button{border:1px solid #2e6a58;background:#fff;color:#1d4a3d;border-radius:999px;padding:6px 12px;font-size:.8rem;cursor:pointer}
+  .cw-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px;background:#f6eee2}
+  .cw-quick button{border:1px solid #9c7a58;background:#fff;color:#6e5039;border-radius:999px;padding:6px 12px;font-size:.8rem;cursor:pointer}
   .cw-form{display:flex;gap:8px;padding:12px;border-top:1px solid #eee;background:#fff}
   .cw-form textarea{flex:1;resize:none;border:1px solid #ddd5c9;border-radius:12px;padding:10px 12px;font:inherit;font-size:.93rem;max-height:100px}
-  .cw-form button{border:0;background:#2e6a58;color:#fff;border-radius:12px;padding:0 16px;cursor:pointer;font-size:18px}
+  .cw-form button{border:0;background:#9c7a58;color:#fff;border-radius:12px;padding:0 16px;cursor:pointer;font-size:18px}
   .cw-form button:disabled{opacity:.5;cursor:default}
   .cw-foot{font-size:.7rem;color:#999;text-align:center;padding:0 12px 8px;background:#fff}`;
   const style = document.createElement('style');
